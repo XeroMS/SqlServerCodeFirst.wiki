@@ -20,7 +20,9 @@ public class EntityName : Entity
 }
 ```
 Whatever you replace EntityName with, is what the name of the table in the database will be.
+
 These go in Domain > Model > Entities
+
 
 Then map the Entity properties like this:
 ```
@@ -40,7 +42,9 @@ public class EntityNameMapping : EntityTypeConfiguration<EntityName>
 }
 ```
 This is how you tell the database to handle the data types for the columns.
+
 These go in Services > Data > Mapping
+
 
 If you need to relate an Entity to some other Entity, you can do something like this:
 ```
