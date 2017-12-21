@@ -85,4 +85,5 @@ Then make sure your resource folder includes these files:
 - Script.net.dll
 
 Here, CitizenFX.Server.dll was used as an example, but would be the same with CitizenFX.Client.dll.
+
 Note the libraries in bold. These are extra libraries that must be included in the resource folder for FX Server to work with Entity Framework and a SQL Server database. These libraries are included in the Externals folder, so don't forget to copy them over.
